@@ -1,0 +1,6 @@
+[project]
+name = "civil3d-mcp"
+version = "1.0.0"
+description = "MCP server that lets Claude run C# inside a running Civil 3D through the Civil 3D MCP Bridge plug-in"
+requires-python = ">=3.11"
+dependencies = ["mcp[cli]"]

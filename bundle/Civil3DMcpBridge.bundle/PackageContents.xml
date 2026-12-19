@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="AutoCAD" ProductType="Application" Name="Civil3DMcpBridge" AppVersion="1.0.0"
+  Description="Local bridge that lets Claude run C# against the Civil 3D API (127.0.0.1 only, token protected)" Author="Abdelrahman Eissawy"
+  ProductCode="{5D1E7A42-9C36-4B8F-A1D0-6E2F3B4C5D71}" UpgradeCode="{8A4F2C19-3B7E-4D65-9F01-2C6D7E8A9B13}">
+  <CompanyDetails Name="Abdelrahman Eissawy" Url="https://github.com/Abdelrahman-Eissawy/civil3d-mcp" />
+  <!-- Civil 3D 2020 to 2024 (.NET Framework 4.8) -->
+  <Components Description="Civil 3D 2020-2024">
+    <RuntimeRequirements OS="Win64" Platform="Civil3D" SeriesMin="R23.1" SeriesMax="R24.3" />
+    <ComponentEntry AppName="Civil3DMcpBridge" ModuleName="./Contents/net48/Civil3DMcpBridge.dll" AppDescription="Civil 3D MCP Bridge" LoadOnAutoCADStartup="True" />
+  </Components>
+  <!-- Civil 3D 2025 and 2026 (.NET 8) -->
+  <Components Description="Civil 3D 2025-2026">
+    <RuntimeRequirements OS="Win64" Platform="Civil3D" SeriesMin="R25.0" SeriesMax="R25.1" />
+    <ComponentEntry AppName="Civil3DMcpBridge" ModuleName="./Contents/net8/Civil3DMcpBridge.dll" AppDescription="Civil 3D MCP Bridge" LoadOnAutoCADStartup="True" />
+  </Components>
+  <!-- Civil 3D 2027 (.NET 10) -->
+  <Components Description="Civil 3D 2027">
+    <RuntimeRequirements OS="Win64" Platform="Civil3D" SeriesMin="R26.0" SeriesMax="R26.0" />
+    <ComponentEntry AppName="Civil3DMcpBridge" ModuleName="./Contents/net10/Civil3DMcpBridge.dll" AppDescription="Civil 3D MCP Bridge" LoadOnAutoCADStartup="True" />
+  </Components>
+</ApplicationPackage>
